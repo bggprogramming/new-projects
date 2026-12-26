@@ -5,7 +5,7 @@ Add one new folder, named after it in lowercase, like `paper-boats/`. Leave ever
 - `index.html`: what people open. Plain files, no build step.
 - `README.md`: `# Its name`, then a short paragraph saying what it is. That is the post people see, so write it like a person.
 - `cover.png`: a 16:9 picture of it running, about 1280 wide.
-- `opentoken.json`: `{ "topic": "Games" }`. One of Health, Technology, Science, Business, Energy, Finance, Culture, Games, Climate, Space, Other.
+- `opentoken.json`: `{ "topic": "Games" }`. One of Health, Technology, Science, Business, Energy, Finance, Culture, Music, ML, Games, Climate, Space, Other.
 
 Keep everything it needs in the folder. Other sites are blocked, except Google Fonts. Make it work on a phone too. Keep the code readable, not minified, so other people can build on it. No file over 25 MB.
 
